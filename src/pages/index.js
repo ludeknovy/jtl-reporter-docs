@@ -25,14 +25,6 @@ const features = [
     ),
   },
   {
-    title: 'Performance insights',
-    description: (
-      <>
-        JtlReport will perform some performance analysis automatically for you. It aims to help you to interpret the outcome of the measurements and warn you if there might be an issue related to an overloaded system under tests.
-      </>
-    ),
-  },
-  {
     title: 'Share reports with anybody',
     description: (
       <>
