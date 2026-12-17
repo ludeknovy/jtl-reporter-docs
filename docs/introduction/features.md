@@ -4,7 +4,7 @@ title: Features
 
 ## Detailed performance test report
 
-JtlReport will provide you with metrics for each label and superimposed metrics such as requests per seconds (RPS), various percentiles, error rate, network data transferred (Mbps), latency, connection time, the total number of users, and more.
+JtlReporter will provide you with metrics for each label and superimposed metrics such as requests per seconds (RPS), various percentiles, error rate, network data transferred (Mbps), latency, connection time, the total number of users, and more.
 
 Most of the metrics are presented to you in form of a chart, this way you can spot issues such as unwanted spikes in response times and drops in throughput in time.
 
@@ -20,7 +20,7 @@ If you run your performance tests regularly as a part of your delivery pipeline,
 
 ## Performance insights
 
-JtlReport will perform some performance analysis automatically for you. It aims to help you to interpret the outcome of the measurements and warn you if there might be an issue related to an overloaded system under tests. Currently, JtlReporter checks three areas, and if any of them evinces poor performance it will mark it and provide you with the details of why it might be so.
+JtlReporter will perform some performance analysis automatically for you. It aims to help you to interpret the outcome of the measurements and warn you if there might be an issue related to an overloaded system under tests. Currently, JtlReporter checks three areas, and if any of them evinces poor performance it will mark it and provide you with the details of why it might be so.
 
 1.  **The performance of the bottom 1% of requests** and how it differs from the average response time, as if the difference is very high it might mean that some of the users will suffer poor performance and that the system under test might have been overloaded under given circumstances.
 
@@ -38,7 +38,7 @@ See how to set up a notification [here](/guides/administration/notification.md).
 
 ## Create custom label chart
 
-JtlReport provides you with a couple of ready-made charts, but you can create your custom chart with any metrics available on it. This way can explore and find even more correlations. The chart gets automatically saved, and the next time you open the performance test report, it preloads the last saved state.
+JtlReporter provides you with a couple of ready-made charts, but you can create your custom chart with any metrics available on it. This way you can explore and find even more correlations. The chart gets automatically saved, and the next time you open the performance test report, it preloads the last saved state.
 
 ## Anonymous report sharing
 Do you need to share a report with someone without the application credentials? No problem, we got you covered - you can create a special link to share the performance test report with anyone without the need of having an account. And no worries, you can always revoke the link. No more to sending HTML reports via emails ;)
