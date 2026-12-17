@@ -68,6 +68,10 @@ module.exports = {
               label: 'GitHub',
               href: 'https://github.com/ludeknovy/jtl-reporter',
             },
+            {
+              label: 'PerfStation',
+              href: 'https://perfstation.com/?utm_source=jtlreporter.com&utm_medium=referral&utm_content=footer',
+            },
           ],
         },
       ],

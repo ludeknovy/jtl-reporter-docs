@@ -43,3 +43,13 @@
 .more {
   margin-top: 15px;
 }
+
+.perfStation {
+  max-width: 800px;
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.perfStation p {
+  margin-bottom: 0;
+}
