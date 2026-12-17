@@ -2,7 +2,7 @@
 title: JMeter
 ---
 
-To integrate JMeter with JtlReport you  have two options:
+To integrate JMeter with JtlReporter you have two options:
 1. Generate CSV file and upload it to the application.
 2. Leverage the jtl listener service and upload the results continuously during test execution using JtlReporter JMeter Backend Listener Plugin.
 

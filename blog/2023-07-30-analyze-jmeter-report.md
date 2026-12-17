@@ -60,5 +60,5 @@ provided metrics - we need to have a look at the graphs to spot the patterns of 
 The Statistics table misses for instance a [standard deviation](/blog/2023/07/14/performance-testing-metric-standard-deviation), a measure of how much the data deviates from the mean or average value. It provides valuable insights into the consistency and reliability of a given metric.
 Another drawback is that finding the respective graph for a given label requires you to go to another tab and find the correct label among the others.
 Last, but not least, it's not very easy to compare those metrics with another report, for instance, you want to assess the new changes in your application
-and compare it with the state before those changes. That's where JtlReport could be handy. It addresses all the above-mentioned issues: [easy test report comparison](/docs/introduction/features#test-run-comparison),
+and compare it with the state before those changes. That's where JtlReporter could be handy. It addresses all the above-mentioned issues: [easy test report comparison](/docs/introduction/features#test-run-comparison),
 [configurable request statistics](/docs/introduction/features#request-statistics-customization) including the standard deviation, graphs integrated into request statistics table and much more.
