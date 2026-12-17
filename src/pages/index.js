@@ -109,6 +109,7 @@ export default function Home() {
         <div className="container">
           <sdiv></sdiv>
         </div>
+        <PerfStationSection />
       </main>
       <QuotesSection />
 
@@ -116,6 +117,19 @@ export default function Home() {
   );
 }
 
+
+function PerfStationSection() {
+  return (
+    <section className={clsx('container', styles.perfStation)}>
+      <p>
+        Need deeper automated analysis? I'm also building{' '}
+        <Link to="https://perfstation.com/?utm_source=jtlreporter.com&utm_medium=referral&utm_content=homepage">PerfStation</Link>,
+        a separate self-hosted tool for JMeter, k6, and Locust that detects regressions and anomalies in your test results.
+        It's in public beta and includes a free edition.
+      </p>
+    </section>
+  );
+}
 
 function QuotesSection() {
   return (
