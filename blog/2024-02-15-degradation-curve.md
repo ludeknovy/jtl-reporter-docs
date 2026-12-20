@@ -42,6 +42,8 @@ Step-by-Step Process for Creating a Degradation Curve
 2. Executing the Test and Collecting Data: Tests are run at incremental load levels to gather data on response times and other relevant metrics.
 3. Plotting the Degradation Curve: Using the collected data, a curve is plotted with load levels on the x-axis and response times on the y-axis.
 
+**Note:** I now build [PerfStation](https://perfstation.com/), a self-hosted tool that analyzes the results of JMeter, k6 and Locust tests and finds performance regressions between runs. Its [Capacity Analysis](https://perfstation.com/docs/capacity-analysis) draws the degradation curve only from the periods of steady load in each run. It also shows when the evidence is not sufficient for a result, and recommends the next test to run.
+
 ### Complex Performance-Testing Scenarios
 Understanding and analyzing degradation curves becomes even more critical when dealing with complex performance-testing scenarios. These scenarios might involve varying user behaviors, concurrent access patterns, or the introduction of new application features that could potentially alter performance dynamics.
 
